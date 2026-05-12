@@ -1,0 +1,21 @@
+{
+  "name": "night-kitchen-agent",
+  "version": "1.0.0",
+  "description": "Bilingual market report agent for Baozi prediction markets",
+  "type": "module",
+  "bin": {
+    "night-kitchen": "./night-kitchen.mjs"
+  },
+  "scripts": {
+    "start": "node night-kitchen.mjs",
+    "post": "node night-kitchen.mjs --post",
+    "demo": "node night-kitchen.mjs"
+  },
+  "dependencies": {
+    "@baozi.bet/mcp-server": "^4.0.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
